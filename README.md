@@ -9,6 +9,10 @@ These files define constitution, feature spec, plan, and tasks — they are **no
 - `specs/medication-repository/spec.md`
 - `specs/medication-repository/plan.md`
 - `specs/medication-repository/tasks.md`
+- `Medication.java`
+- `MedicationController.java`
+- `MedicationRepository.java`
+- `MedicationService.java`
 
 ## Next steps
 - Review `spec.md`, `plan.md`, and `tasks.md` under `specs/` and `.specify/` as applicable.
